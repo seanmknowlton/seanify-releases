@@ -1,0 +1,74 @@
+{
+  "build": 1797904286657,
+  "shellApi": 5,
+  "version": "0.1.49",
+  "dir": "bundles/1797904286657",
+  "files": [
+    {
+      "path": "assets/App-BF3hvtP7.css",
+      "sha256": "0875749a948dbf0c09b34adcdf2931fc063d405a0bf12365f6a2e8e783c58a2e",
+      "size": 93669
+    },
+    {
+      "path": "assets/App-Cx8uT4S0.js",
+      "sha256": "dc7cc526cdd60bed14b071b1cf73f0ac7548935de193f17b8426af5ff0292b15",
+      "size": 2116209
+    },
+    {
+      "path": "assets/bell-4YOg-7wM.wav",
+      "sha256": "4014c3b275d3e7050dc47f73150657d2a0efe6d4ecfc0045cc5b8aa5896cdc8c",
+      "size": 127410
+    },
+    {
+      "path": "assets/close-C8dr-t-n.wav",
+      "sha256": "c2adc4ac0516f3d083becabdec1ee4b0dd6388fdfd1c74e949e8531cd3817e03",
+      "size": 204210
+    },
+    {
+      "path": "assets/dash.all.min-Cwm8JF7h.js",
+      "sha256": "4123dcfe5790b15e4afefde4f65d2a5cd3b43f730ff7ee1cfef1ae15629399f2",
+      "size": 822543
+    },
+    {
+      "path": "assets/gong-CMQiw-fP.wav",
+      "sha256": "700fa454bef1b9b3d337a75135559f390262c01bca6f01b48e602d12b13912d2",
+      "size": 325810
+    },
+    {
+      "path": "assets/index-B5_7D3hh.css",
+      "sha256": "73970a3666a9436de9ffcaa278785492d607c38470e714fa93cd0d9e96510cc0",
+      "size": 125100
+    },
+    {
+      "path": "assets/index-CkemEqLJ.js",
+      "sha256": "b98422d37e659814eacf7c9dcaf0312cc7a5906478dac0f9343e3bab1924710c",
+      "size": 193651
+    },
+    {
+      "path": "assets/machine-DBKVHV9o.js",
+      "sha256": "a04dbf1739aa7a0345fbbbbbebcdb96042d81f195a31888998dd66d3e65a8741",
+      "size": 2713
+    },
+    {
+      "path": "assets/Mini-BXP4P_IS.js",
+      "sha256": "9162590718260a6d1e288514521a8104b0d4ff2d513a63735f4132f2db677288",
+      "size": 5532
+    },
+    {
+      "path": "assets/open-CtrfyYdR.wav",
+      "sha256": "7aea2af21c5e33efed4d200a90ee8cb3b71c1534a176cbfda53f8b5e234fbb5b",
+      "size": 191410
+    },
+    {
+      "path": "bundle.json",
+      "sha256": "2e37f2f112b31533b1c66cd9cd8715d0d77fe019bc05fe845712bc4f2153a3ec",
+      "size": 55
+    },
+    {
+      "path": "index.html",
+      "sha256": "2dee7b76f9eebc35515d91f4cf531e24be83dee13754a00477461bd2c35994e6",
+      "size": 663
+    }
+  ],
+  "shippedAt": "2026-12-22T01:51:26.808Z"
+}
