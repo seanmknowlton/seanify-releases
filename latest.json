@@ -1,0 +1,94 @@
+{
+  "build": 1798582958110,
+  "shellApi": 5,
+  "version": "0.1.50",
+  "dir": "bundles/1798582958110",
+  "files": [
+    {
+      "path": "assets/App-BlV4J_Ul.js",
+      "sha256": "8fc22582c1968831027fac46dc3debc6e8d6bb68c0b776c0110d338bca948ba5",
+      "size": 2566219
+    },
+    {
+      "path": "assets/App-llgqefp-.css",
+      "sha256": "2905f3824d08ba4edc0a318fa873235076afc5e01b749de4d52a65a922e41771",
+      "size": 136467
+    },
+    {
+      "path": "assets/bell-4YOg-7wM.wav",
+      "sha256": "4014c3b275d3e7050dc47f73150657d2a0efe6d4ecfc0045cc5b8aa5896cdc8c",
+      "size": 127410
+    },
+    {
+      "path": "assets/close-C8dr-t-n.wav",
+      "sha256": "c2adc4ac0516f3d083becabdec1ee4b0dd6388fdfd1c74e949e8531cd3817e03",
+      "size": 204210
+    },
+    {
+      "path": "assets/dash.all.min-Cwm8JF7h.js",
+      "sha256": "4123dcfe5790b15e4afefde4f65d2a5cd3b43f730ff7ee1cfef1ae15629399f2",
+      "size": 822543
+    },
+    {
+      "path": "assets/ear-BL5fBBzi.js",
+      "sha256": "895f692d49616398ecc75e6feace3ce345c3f08149cd0b223fc71b4f22e46799",
+      "size": 3113
+    },
+    {
+      "path": "assets/gong-CMQiw-fP.wav",
+      "sha256": "700fa454bef1b9b3d337a75135559f390262c01bca6f01b48e602d12b13912d2",
+      "size": 325810
+    },
+    {
+      "path": "assets/index-1FCt8QQN.js",
+      "sha256": "3b1e79d562d4b47f716500445b30f7ed7e0d49feaf091053b090c1511123a731",
+      "size": 193651
+    },
+    {
+      "path": "assets/index-BuvzN0C0.css",
+      "sha256": "eea9ef404c1075121c63d5b9682363aa1f5eea2dd2cb4cdc74fa433feea04531",
+      "size": 128634
+    },
+    {
+      "path": "assets/machine-DBKVHV9o.js",
+      "sha256": "a04dbf1739aa7a0345fbbbbbebcdb96042d81f195a31888998dd66d3e65a8741",
+      "size": 2713
+    },
+    {
+      "path": "assets/Mini-CSpowbe-.js",
+      "sha256": "d69b198f8f7094b34fbc0ac062a348f9f4409fa31b79f700c4526705e1d15c07",
+      "size": 5532
+    },
+    {
+      "path": "assets/open-CtrfyYdR.wav",
+      "sha256": "7aea2af21c5e33efed4d200a90ee8cb3b71c1534a176cbfda53f8b5e234fbb5b",
+      "size": 191410
+    },
+    {
+      "path": "assets/outfit-DvKvCyLK.woff2",
+      "sha256": "9e30df840c5a2a5d9a6f5f5b543bb39828711b2639efa4cbeaab36d2ed998ccc",
+      "size": 31492
+    },
+    {
+      "path": "assets/signalsmith-Bav8mAzD.js",
+      "sha256": "97530b11d5bc01015af4cde40d6aa55ff10c40aa1294ca4c8c5762027d517a46",
+      "size": 113867
+    },
+    {
+      "path": "assets/signalsmith-Czf01ApG.js",
+      "sha256": "d7b0f95c65b4310a94e093913e2ba41fc527134783788021d984980ed8cb6a9f",
+      "size": 99182
+    },
+    {
+      "path": "bundle.json",
+      "sha256": "9a2c6808f10f36a93cc96366d1ce20abe34ad0da4e2fab81c19a7f3bff2e2b55",
+      "size": 55
+    },
+    {
+      "path": "index.html",
+      "sha256": "3eaf67b95bbdcba7af46f7e0079b14019ee2ac8d617476be07e16ae627b7b1f8",
+      "size": 682
+    }
+  ],
+  "shippedAt": "2026-12-29T22:22:38.278Z"
+}
